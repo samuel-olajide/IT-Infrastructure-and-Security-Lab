@@ -51,7 +51,6 @@ The following technologies and tools are planned for the project.
 | VirtualBox | Build and manage virtual machines |
 | GitHub | Project documentation and version control |
 | Cisco Packet Tracer	| Network design, VLANs, routing and network simulation |
-| VirtualBox	| Virtual machine management |
 
 The exact tools and versions used will be documented as the project develops.
 
